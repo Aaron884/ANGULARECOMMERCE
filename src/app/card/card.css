@@ -1,0 +1,12 @@
+.card{
+    height:100%;
+    margin-top:20px;
+    margin-bottom:20px;
+}
+
+
+.product-image{
+    height:250px;
+    width:100%;
+    object-fit:cover;
+}

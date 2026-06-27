@@ -1,0 +1,8 @@
+.home-img{
+    height:94vh;
+    object-fit: cover;
+}
+
+.carousel {
+  background: red;
+}
